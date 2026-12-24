@@ -8,6 +8,8 @@ I use Kotlin Multiplatform for shared rules and data, with SwiftUI on iOS and Je
 
 I use Claude Code and OpenAI Codex to implement small, reviewable changes. I give agents a map of the repository, a command to run and a clear pass condition. For a change to a simulation, I run the same seeds against both versions, compare outcomes and play through the result on a phone.
 
+I wrote about a debugging habit I use with agents in [Find a Passing Example Before Investigating the Failure](https://pocketgrove.com/blog/debug-agent-failures-with-passing-examples/).
+
 ## Selected work
 
 - [Anniversary Tracker](https://pocketgrove.com/apps/anniversary-tracker/) keeps dates, reminders and countdowns together on iPhone and Android.
