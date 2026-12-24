@@ -10,6 +10,12 @@ I use Claude Code and OpenAI Codex to implement small, reviewable changes. I giv
 
 I wrote about a debugging habit I use with agents in [Find a Passing Example Before Investigating the Failure](https://pocketgrove.com/blog/debug-agent-failures-with-passing-examples/).
 
+## A small Swift evaluation
+
+[Replay a search race in Swift](https://github.com/CongL3/CongL3/blob/main/SearchReplay.swift) tests a change an agent might propose. If someone searches for “tea”, then “toast”, then “tea” again, can an old response overwrite the latest results?
+
+The example tries every completion order and success or failure combination for three outstanding requests. Matching the query fails 42 of 48 cases. Matching the request ID passes all 48. Run `swift SearchReplay.swift` to reproduce the comparison without a network connection or simulator.
+
 ## Selected work
 
 - [Anniversary Tracker](https://pocketgrove.com/apps/anniversary-tracker/) keeps dates, reminders and countdowns together on iPhone and Android.
