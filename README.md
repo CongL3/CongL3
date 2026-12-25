@@ -1,25 +1,60 @@
-# Cong Le
+# Hi 👋 I'm Cong Le
 
-I’m a Technical Lead at Capital One UK, based in Nottingham. I’ve spent more than a decade working on iOS, from Objective-C and UIKit to Swift and SwiftUI. I’m particularly interested in how teams divide a large app into modules and keep changes easy to test.
+I'm a Technical Lead at Capital One UK, based in Nottingham. I'm a relaxed, curious developer who enjoys creating intuitive mobile experiences and solving complex technical challenges.
 
-## How I work on independent projects
+Alongside my day job, I build apps and games through **Pocket Grove Ltd** — from everyday tools to sports career simulators, with native iOS and Android experiences and the services behind them.
 
-I use Kotlin Multiplatform for shared rules and data, with SwiftUI on iOS and Jetpack Compose on Android. A useful test of that boundary is whether I can run a game season without opening either app.
+🌐 [My website](https://www.cong-le.com/) · [All my apps and games](https://pocketgrove.com/?utm_source=github&utm_medium=referral&utm_campaign=profile_portfolio) · [What I’ve learnt building them](https://pocketgrove.com/blog/developer/) · [LinkedIn](https://www.linkedin.com/in/cong-le-ios/)
 
-I use Claude Code and OpenAI Codex to implement small, reviewable changes. I give agents a map of the repository, a command to run and a clear pass condition. For a change to a simulation, I run the same seeds against both versions, compare outcomes and play through the result on a phone.
+## A few things I've built 📱
 
-I wrote about a debugging habit I use with agents in [Find a Passing Example Before Investigating the Failure](https://pocketgrove.com/blog/debug-agent-failures-with-passing-examples/).
+* 🎙️ [HearBee](https://pocketgrove.com/live-captions-hearbee/) turns nearby speech into large, easy-to-read captions. Speech recognition runs on your iPhone.
+* 🃏 [CardDex](https://pocketgrove.com/apps/carddex-tcg-scanner-value/) lets you scan Pokémon cards, check their value and keep track of your collection.
+* 🌊 [CoastClock](https://pocketgrove.com/coastclock-tide-times-uk/) tells you when the tide’s coming in around the UK, even when you’ve got no signal.
+* 💛 [Anniversary Tracker](https://pocketgrove.com/anniversary-tracker/) counts the days you’ve been together and reminds you when the big ones are coming up. Available on iPhone and Android.
+* ⚽ [Football Career Quest](https://pocketgrove.com/football-career-quest/) puts you in the boots of a young footballer. Train, play matches and decide when to move clubs.
 
-## A small Swift evaluation
+## What I'm working on
 
-[Replay a search race in Swift](https://github.com/CongL3/CongL3/blob/main/SearchReplay.swift) tests a change an agent might propose. If someone searches for “tea”, then “toast”, then “tea” again, can an old response overwrite the latest results?
+* Working as a Technical Lead at [Capital One UK](https://jobs.capitalone.co.uk/)
+* Building and maintaining the [Pocket Grove](https://pocketgrove.com/) app and game portfolio
+* Sharing domain and data logic with **Kotlin Multiplatform**, alongside native SwiftUI and Compose interfaces
+* Exploring image recognition and AI-assisted development, backed by automated checks and device testing
 
-The example tries every completion order and success or failure combination for three outstanding requests. Matching the query fails 42 of 48 cases. Matching the request ID passes all 48. Run `swift SearchReplay.swift` to reproduce the comparison without a network connection or simulator.
+## Mobile Tech Stack
 
-## Selected work
+![Swift](https://img.shields.io/badge/-Swift-FA7343?style=flat-square&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/-SwiftUI-147EFB?style=flat-square&logo=swift&logoColor=white)
+![UIKit](https://img.shields.io/badge/-UIKit-2396F3?style=flat-square&logo=apple&logoColor=white)
+![Objective-C](https://img.shields.io/badge/-Objective--C-438EFF?style=flat-square&logo=apple&logoColor=white)
+![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/-Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Kotlin Multiplatform](https://img.shields.io/badge/-Kotlin%20Multiplatform-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![XCTest](https://img.shields.io/badge/-XCTest-147EFB?style=flat-square&logo=xcode&logoColor=white)
 
-- [Anniversary Tracker](https://pocketgrove.com/apps/anniversary-tracker/) keeps dates, reminders and countdowns together on iPhone and Android.
-- [Football Career Quest](https://pocketgrove.com/apps/football-career-quest/) lets you develop a player, move between clubs and play through a career.
-- [Pocket Grove](https://pocketgrove.com/?utm_source=github&utm_medium=referral&utm_campaign=profile_portfolio) brings together my independent apps and games.
+### Backend & Infrastructure
 
-[Engineering experience and portfolio](https://www.cong-le.com/) · [LinkedIn](https://www.linkedin.com/in/cong-le-ios/)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-333333?style=flat-square&logo=linux&logoColor=white)
+
+### Development Tools & Practices
+
+![Xcode](https://img.shields.io/badge/-Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white)
+![Android Studio](https://img.shields.io/badge/-Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Fastlane](https://img.shields.io/badge/-Fastlane-00A86B?style=flat-square&logo=fastlane&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Firebase](https://img.shields.io/badge/-Firebase-DD8800?style=flat-square&logo=firebase&logoColor=white)
+![Gradle](https://img.shields.io/badge/-Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
+
+## Let's Connect
+
+[![Pocket Grove](https://img.shields.io/badge/-Pocket%20Grove-4A90D9?style=flat-square&logo=googlechrome&logoColor=white)](https://pocketgrove.com/)
+[![Blog](https://img.shields.io/badge/-Blog-555555?style=flat-square&logo=readthedocs&logoColor=white)](https://pocketgrove.com/blog/developer/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cong-le-ios/)
+[![Medium](https://img.shields.io/badge/-Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@congle)
+[![Stack Overflow](https://img.shields.io/badge/-Stack%20Overflow-FE7A16?style=flat-square&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/1265601/congl3)
+[![X](https://img.shields.io/badge/-X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/CongLe)
+[![Product Hunt](https://img.shields.io/badge/-Product%20Hunt-DA552F?style=flat-square&logo=producthunt&logoColor=white)](https://www.producthunt.com/@cong_le1)
